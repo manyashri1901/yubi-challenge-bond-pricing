@@ -3,7 +3,7 @@
 - **Candidate Name:** Manya Shrivastava
 - **Institution & Roll Identifier:** VIT Vellore | 23BKT0122
 - **GitHub Repository Link:** https://github.com/manyashri1901/yubi-challenge-bond-pricing
-- **Target Commit Hash:** [FILL ME after final push: output of `git rev-parse HEAD`]
+- **Target Commit Hash:** f81e0df88e7007343bcfcd7146e7d3313ed1f389 (code frozen here; the next commit changes only this line)
 
 ## 1. Problem Definition
 
