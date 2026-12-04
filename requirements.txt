@@ -1,0 +1,13 @@
+# Runtime
+numpy==2.2.6
+# Test suite (every transitive dependency pinned; installed with --no-deps)
+pytest==9.2.0
+hypothesis==6.170.28
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0
+sortedcontainers==2.4.0
+colorama==0.4.6 ; sys_platform == "win32"
+# Independent reference used only by tests/test_quantlib_crosscheck.py (skipped if absent)
+QuantLib==1.44

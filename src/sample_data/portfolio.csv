@@ -1,0 +1,6 @@
+bond_id,issue_date,maturity_date,face,coupon_rate,frequency,day_count,end_of_month,calls,amortization,quote_type,quote
+CSV-BULLET,2024-04-08,2034-04-08,10000,0.0710,2,30E/360,,,,clean_price,104.25
+CSV-ZERO,2025-05-15,2026-05-14,100,,0,ACT/365F,,,,yield,0.0556
+CSV-CALLABLE,2025-03-31,2035-03-31,1000000,0.0815,2,30/360,true,2030-03-31:102;2032-03-31:101,,clean_price,108.40
+CSV-AMORTISING,2023-01-15,2033-01-15,500000,0.0820,4,30E/360,,,LINEAR,spread,0.0120
+CSV-MATURED,2015-01-15,2025-01-15,100,0.0750,2,ACT/ACT ICMA,,,,clean_price,100

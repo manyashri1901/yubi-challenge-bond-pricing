@@ -1,0 +1,18 @@
+{
+  "bond_id": "SAMPLE-CORP-CALLABLE-2035",
+  "issue_date": "2025-03-31",
+  "maturity_date": "2035-03-31",
+  "face": 1000000,
+  "currency": "INR",
+  "coupon_rate": 0.0815,
+  "frequency": "SEMI_ANNUAL",
+  "day_count": "30/360",
+  "end_of_month": true,
+  "business_day": "MODIFIED_FOLLOWING",
+  "calendar": "INDIA_SAMPLE",
+  "calls": [
+    {"date": "2030-03-31", "price": 102},
+    {"date": "2032-03-31", "price": 101},
+    {"date": "2033-03-31", "price": 100}
+  ]
+}

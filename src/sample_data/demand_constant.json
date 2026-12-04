@@ -1,0 +1,5 @@
+{
+  "model": "constant_elasticity",
+  "scale": 1e21,
+  "elasticity": 6
+}

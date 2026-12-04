@@ -1,0 +1,21 @@
+{
+  "as_of": "2025-06-13",
+  "currency": "INR",
+  "type": "zero",
+  "compounding": 2,
+  "interpolation": "LINEAR_ZERO",
+  "credit_spread": 0.0085,
+  "max_age_days": 5,
+  "points": [
+    {"tenor": "3M", "rate": 0.0542},
+    {"tenor": "6M", "rate": 0.0549},
+    {"tenor": "1Y", "rate": 0.0556},
+    {"tenor": "2Y", "rate": 0.0571},
+    {"tenor": "3Y", "rate": 0.0583},
+    {"tenor": "5Y", "rate": 0.0604},
+    {"tenor": "7Y", "rate": 0.0622},
+    {"tenor": "10Y", "rate": 0.0637},
+    {"tenor": "15Y", "rate": 0.0659},
+    {"tenor": "30Y", "rate": 0.0698}
+  ]
+}

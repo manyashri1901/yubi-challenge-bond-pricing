@@ -1,0 +1,16 @@
+{
+  "as_of": "2025-06-13",
+  "currency": "INR",
+  "type": "par",
+  "frequency": 2,
+  "interpolation": "LOG_LINEAR_DF",
+  "points": [
+    {"tenor": "3M", "rate": 0.0540},
+    {"tenor": "6M", "rate": 0.0548},
+    {"tenor": "1Y", "rate": 0.0555},
+    {"tenor": "2Y", "rate": 0.0570},
+    {"tenor": "5Y", "rate": 0.0601},
+    {"tenor": "10Y", "rate": 0.0631},
+    {"tenor": "30Y", "rate": 0.0680}
+  ]
+}

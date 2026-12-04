@@ -1,0 +1,7 @@
+{
+  "model": "logit",
+  "market_size": 50000000000,
+  "intercept": -2.2,
+  "sensitivity": 140,
+  "benchmark_yield": 0.064
+}
